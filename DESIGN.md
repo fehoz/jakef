@@ -1,0 +1,9 @@
+# qesas design notes
+
+These design notes explain why qesas keeps its via count report sorted, small and free of runtime dependencies.
+
+Goals: via count for HTTP exchanges, nothing else.
+
+- Deterministic output: findings are sorted before printing.
+- No network access and no dependencies.
+- Header names are case-insensitive but some proxies still mangle them, so the parser treats that case explicitly.
