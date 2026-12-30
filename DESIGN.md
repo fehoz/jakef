@@ -1,0 +1,9 @@
+# wuxah design notes
+
+These design notes explain why wuxah keeps its cron trace report sorted, small and free of runtime dependencies.
+
+Goals: cron trace for cron schedules, nothing else.
+
+- Deterministic output: findings are sorted before printing.
+- No network access and no dependencies.
+- Time zones must be explicit or the host clock decides, so the parser treats that case explicitly.
